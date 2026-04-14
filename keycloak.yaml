@@ -34,10 +34,6 @@ spec:
               value: admin
             - name: KEYCLOAK_ADMIN_PASSWORD
               value: admin123
-            - name: KC_HOSTNAME
-              value: keycloak-svc.dynalytics-core.svc.cluster.local
-            - name: KC_HOSTNAME_PORT
-              value: "80"
             - name: KC_HOSTNAME_STRICT
               value: "false"
             - name: KC_HTTP_ENABLED

@@ -6,7 +6,7 @@ metadata:
   labels:
     app: dynalytics-core
 spec:
-  replicas: 2
+  replicas: 1
   selector:
     matchLabels:
       app: dynalytics-core
