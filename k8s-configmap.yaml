@@ -7,7 +7,6 @@ data:
   DB_HOST: "dynalytics-db.dynalytics-db.svc.cluster.local"
   DB_PORT: "5432"
   DB_USER: "postgres"
-  DB_PASSWORD: "admin123"
   DB_NAME: "db_users"
   KEYCLOAK_URL: "http://keycloak-svc.dynalytics-core.svc.cluster.local"
   KEYCLOAK_REALM: "dynalytics"

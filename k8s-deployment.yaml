@@ -23,8 +23,8 @@ spec:
         - containerPort: 8080
           name: http
         envFrom:
-        - configMapRef:
-            name: dynalytics-core-config
+        - secretRef:
+            name: dynalytics-core-secret
         resources:
           requests:
             cpu: 100m

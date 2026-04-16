@@ -19,24 +19,6 @@ spec:
           args: ["start-dev"]
           ports:
             - containerPort: 8080
-          env:
-            - name: KC_DB
-              value: postgres
-            - name: KC_DB_URL_HOST
-              value: dynalytics-db.dynalytics-db.svc.cluster.local
-            - name: KC_DB_URL_DATABASE
-              value: keycloak
-            - name: KC_DB_USERNAME
-              value: keycloak_user
-            - name: KC_DB_PASSWORD
-              value: keycloak123
-            - name: KEYCLOAK_ADMIN
-              value: admin
-            - name: KEYCLOAK_ADMIN_PASSWORD
-              value: admin123
-            - name: KC_HOSTNAME_STRICT
-              value: "false"
-            - name: KC_HTTP_ENABLED
-              value: "true"
-            - name: KC_PROXY
-              value: "passthrough"
+          envFrom:
+          - secretRef:
+              name: keycloak-secret
